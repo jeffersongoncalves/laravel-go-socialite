@@ -1,5 +1,9 @@
 # Laravel Go Socialite
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-socialite?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-socialite/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-socialite/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-socialite/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-socialite?style=flat-square)](LICENSE.md)
+
 Account linking and ready-made login routes on top of the [social login](https://go.laravel.com) of Laravel for Go (`go.laravel.com/auth/social`): a `social_accounts` table that links each provider account to a user with its encrypted tokens, a resolver that finds or registers the user, and redirect/callback handlers that log them in.
 
 Go take on [jeffersongoncalves/laravel-socialite](https://github.com/jeffersongoncalves/laravel-socialite). The PHP package needed laravel/socialite; here the framework's `auth/social` does the OAuth part (Google, GitHub, Microsoft and any provider you register).
